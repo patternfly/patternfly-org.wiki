@@ -1,5 +1,3 @@
-## Set up patternfly-toolkit in a local environment running Mac OS X
-
 1. [Install Xcode](https://itunes.apple.com/us/app/xcode/id497799835?ls=1&mt=12)
 
 1. In the Terminal, type `xcode-select --install`
