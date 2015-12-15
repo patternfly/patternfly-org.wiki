@@ -18,7 +18,7 @@
 
 1. Click the **Clone** button that appears in the GitHub Desktop app.
 
-1. [Return to the patternfly-toolkit page and follow the Development Setup Directions](https://github.com/patternfly/patternfly-toolkit#development-setup)
+1. [Return to the patternfly-toolkit page and follow the Development Setup Directions](https://github.com/patternfly/patternfly-toolkit#development-setup).
    
    Notes:
     * You **do not** need to install Ruby as it is already installed.
