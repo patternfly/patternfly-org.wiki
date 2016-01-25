@@ -7,4 +7,4 @@
 1. copy renamed folder to `source/`
 1. commit changes (should be the addition of the new folder and its contents)
 
-**Important:**  for this to work, all href and src attribute values contained within source/ must start with {{ site.baseurl }}.
+**Important:**  for this to work, all href and src attribute values contained within `source/` must start with {{ site.baseurl }}.
