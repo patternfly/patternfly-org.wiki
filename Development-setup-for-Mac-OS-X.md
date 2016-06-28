@@ -14,9 +14,9 @@
 
 1. Navigate to the [patternfly-org](https://github.com/patternfly/patternfly-org) page.
 
-1. Click the green "Clone or Download" button on the right.
+1. Click the green **Clone or Download** button on the right.
 
-1. Click the "Open in Desktop" button at the bottom left of the Clone or Download dropdown.
+1. Click the **Open in Desktop** button at the bottom left of the Clone or Download dropdown.
 
 1. Click the **Clone** button that appears in the GitHub Desktop app and make note of the location you save to.
 
