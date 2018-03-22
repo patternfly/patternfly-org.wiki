@@ -1,4 +1,4 @@
-# PatternFly Org Getting Started
+## PatternFly Org Getting Started
 
 To get PatternFly Org up and running, the manual setup is recommended to begin with but there is also a docker setup as well if docker is preferred.
 
