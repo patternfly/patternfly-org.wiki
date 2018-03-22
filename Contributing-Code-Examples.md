@@ -1,4 +1,4 @@
-# Contribute Existing PatternFly Example and Code Snippet
+## Contribute Existing PatternFly Example and Code Snippet
 Once patternfly-org is up and running, to contribute an existing patternfly example and code snippet to display on patternfly-org, a `code.md` file for that pattern must be created first. 
 
 ## How to create the code.md file
