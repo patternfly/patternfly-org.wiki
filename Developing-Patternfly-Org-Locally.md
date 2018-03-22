@@ -1,6 +1,6 @@
 ## PatternFly Org Getting Started
 
-To get PatternFly Org up and running, the manual setup is recommended to begin with but there is also a docker setup as well if docker is preferred.
+To get PatternFly Org up and running, the manual setup is recommended to begin with but a docker setup is available as well if preferred.
 
 
 ## Development Setup - with Docker
