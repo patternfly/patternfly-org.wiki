@@ -21,12 +21,12 @@ The same classes and html structure as shown in the image above can be used for 
 
 **Note**: the include syntax structure for the examples are `{% include widgets/{pattern-directory-name}/{html-file} %}`
 
-The patternfly-org build uses the `repos/patternfly-core/tests/pages/_includes/widgets` directory and ports it over to the `_build/_includes/widgets directory` which is how patternfly-org is able to reference and include the html from [patternfly-core](https://github.com/patternfly/patternfly) into the code examples. 
+The patternfly-org build uses the `repos/patternfly-core/tests/pages/_includes/widgets` directory and ports it over to the `_build/_includes/widgets` directory which is how the patternfly-org `_site` is able to reference and include the html from [patternfly-core](https://github.com/patternfly/patternfly) into the code examples. 
 
 So because of this, in patternfly-core there needs to be an html file available in the `tests/pages/_include/widgets` directory for the particular pattern that you are trying to include on patternfly-org, or an issue will need to be a filed and PR submitted to the patternfly-core repo.
 
 ## How to display the code.md file locally
-After creating your `code.md` file, in order to see your changes locally on patternfly-org there will need to be some changes made in the patternfly-design repo. When running the patternfly-org build, a `repos` folder gets generated through a grunt task which essentially clones each patternfly repo’s master branch and makes a copy of it inside of patternfly-org for reference which is also how the html for each pattern from patternfly-core is able to be included in the code examples. 
+After creating your `code.md` file, in order to see your changes locally on patternfly-org there will need to be some changes made in the patternfly-design repo. When running the patternfly-org build, a `repos` folder gets generated through a grunt task which essentially clones each patternfly repo’s master branch and makes a copy of it inside of patternfly-org for reference which is also how the html for each pattern from patternfly-core is able to be included in the code examples. This can be noticed by looking inside of the `_build/_includes/widgets` directory in your code editor or looking at the `gruntfile.js`
 
 **Note**: This generated folder may be hidden in some code editors, so check your editor settings. In order to test the changes made in the experimental features `code.md`, there will need to be some changes made inside of the `site.md` file of the patternfly-design repo. This can be done through the repos folder that gets generated from the build. 
 
@@ -62,7 +62,7 @@ Once the `code.md` file path is assigned to the `code_html` variable, it should 
 
 Some patternfly components are full pages such as the login pages and others. The steps to add the code to patternfly-org are similar to what is documented previously with some variation. [Single Single On (SSO)](https://rawgit.com/patternfly/patternfly/master-dist/dist/tests/login-single-sign-on.html) will be used for this example. 
 
-First step is creating a html file for SSO inside of `source/pattern-library/application-framework` In this example it is named: `login-single-sign-on.html` to match the naming convention in [patternfly-core](https://github.com/patternfly/patternfly/tree/master/tests/pages/_includes/widgets/framework/login-single-sign-on.html).
+First step is creating a html file for SSO inside of `source/pattern-library/application-framework`. In this example it is named: `login-single-sign-on.html` to match the naming convention in [patternfly-core](https://github.com/patternfly/patternfly/tree/master/tests/pages/_includes/widgets/framework/login-single-sign-on.html).
 
 <img width="230" alt="screen shot 2018-03-21 at 7 15 21 pm" src="https://user-images.githubusercontent.com/20052391/37797462-4319d43a-2df0-11e8-9ee1-f4672f67e2b7.png">
 <br/><br/>
@@ -72,9 +72,7 @@ This file will include the [jekyll YAML front matter](https://jekyllrb.com/docs/
 * Author
 * Layout
 
-It will also contain an include that points to the path of the patternfly-core html file. In this example it points to: `widgets/framework/login-single-sign-on.html` which is the same path [here](https://github.com/patternfly/patternfly/tree/master/tests/pages/_includes/widgets/framework/login-single-sign-on.html) in patternfly-core.
-
-**Note**: the [patternfly-core includes](https://github.com/patternfly/patternfly/tree/master/tests/pages/_includes/widgets) from the `tests/pages/_includes/widgets` directory are cloned and copied/ported over in the repos folder and site build which can then be used as includes on the patternfly-org site for the code examples. This can be noticed by looking inside of the `_build/_includes/widgets` directory in your code editor or looking at the `gruntfile.js`
+It will also contain an include that points to the path of the patternfly-core html file. In this example it points to: `widgets/framework/login-single-sign-on.html` which is essentially the same path [here](https://github.com/patternfly/patternfly/tree/master/tests/pages/_includes/widgets/framework/login-single-sign-on.html) in patternfly-core and can be seen inside the `_build/_includes/widgets` directory in your code editor.
 
 <img width="545" alt="screen shot 2018-03-21 at 7 18 28 pm" src="https://user-images.githubusercontent.com/20052391/37797538-7dc9d4f4-2df0-11e8-8ea1-ee372fa4b7ec.png">
 <br/><br/>
