@@ -74,7 +74,7 @@ This file will include the [jekyll YAML front matter](https://jekyllrb.com/docs/
 
 It will also contain an include that points to the path of the patternfly-core html file. In this example it points to: `widgets/framework/login-single-sign-on.html` which is the same path [here](https://github.com/patternfly/patternfly/tree/master/tests/pages/_includes/widgets/framework/login-single-sign-on.html) in patternfly-core.
 
-**Note**: the [patternfly-core includes](https://github.com/patternfly/patternfly/tree/master/tests/pages/_includes/widgets) from the `tests/pages/_includes/widgets` directory are cloned and copied/ported over in the repos folder for access/reference in order to be used as includes on the patternfly-org site. This can be noticed by looking inside of the `_build/_includes/widgets` directory in your code editor or looking at the `gruntfile.js`
+**Note**: the [patternfly-core includes](https://github.com/patternfly/patternfly/tree/master/tests/pages/_includes/widgets) from the `tests/pages/_includes/widgets` directory are cloned and copied/ported over in the repos folder and site build which can then be used as includes on the patternfly-org site for the code examples. This can be noticed by looking inside of the `_build/_includes/widgets` directory in your code editor or looking at the `gruntfile.js`
 
 <img width="545" alt="screen shot 2018-03-21 at 7 18 28 pm" src="https://user-images.githubusercontent.com/20052391/37797538-7dc9d4f4-2df0-11e8-8ea1-ee372fa4b7ec.png">
 <br/><br/>
