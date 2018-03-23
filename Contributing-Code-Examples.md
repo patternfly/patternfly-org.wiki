@@ -77,7 +77,7 @@ It will also contain an include that points to the path of the patternfly-core h
 <img width="545" alt="screen shot 2018-03-21 at 7 18 28 pm" src="https://user-images.githubusercontent.com/20052391/37797538-7dc9d4f4-2df0-11e8-8ea1-ee372fa4b7ec.png">
 <br/><br/>
 
-Some pages will need to include additional information such as showing/hiding submenus, icons, or javascript that the pattern is dependent on. For example the screenshot below has more variables in the front matter related to it. Essentially these html pages in pf-org are the same as the [tests/page](https://github.com/patternfly/patternfly/tree/master/tests/pages) html in patternfly-core so some may require additional front matter. 
+Some pages will need to include additional information such as showing/hiding submenus, icons, or javascript that the pattern is dependent on. For example the screenshot below has more variables in the front matter related to it. Essentially these html pages in pf-org are the same as the [tests/pages](https://github.com/patternfly/patternfly/tree/master/tests/pages) html in patternfly-core so some may require additional front matter. 
 
 <img width="714" alt="screen shot 2018-03-21 at 7 27 00 pm" src="https://user-images.githubusercontent.com/20052391/37797598-a7127316-2df0-11e8-894f-6cd2741bdd52.png">
 <br/><br/>
