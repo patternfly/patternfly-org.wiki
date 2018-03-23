@@ -1,4 +1,4 @@
-## Submit a PR to patternfly-org and patternfly-design repos
+## Submit a PR to the patternfly-org and patternfly-design repos
 
 After contributing an existing patternfly code example and snippet to your local patternfly-org fork/clone, add and commit your changes:
 
