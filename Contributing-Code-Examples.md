@@ -66,7 +66,7 @@ For this example using the login page, a `doc.md` file should be created inside 
 <img width="228" alt="screen shot 2018-04-05 at 1 12 31 pm" src="https://user-images.githubusercontent.com/20052391/38382066-c1d67058-38d6-11e8-8b6e-92b25d328cfe.png">
 <br/><br/>
 
-The doc.md file should contain relevant and useful information and/or documentation that should be noted for that particular component such as the selector(s) involved, what it’s applied to, if it’s required, and a summary/general comments.
+The `doc.md` file should contain relevant and useful information and/or documentation that should be noted for that particular component such as the selector(s) involved, what it’s applied to, if it’s required, and a summary/general comments.
 
 <img width="542" alt="screen shot 2018-04-05 at 1 21 38 pm" src="https://user-images.githubusercontent.com/20052391/38382093-d7be483c-38d6-11e8-886b-5632929b9de8.png">
 <br/><br/>
@@ -115,7 +115,7 @@ Upon being satisfied with how the doc.md appears locally, changes can be saved a
 
 A separate PR in the [patternfly-design](https://github.com/patternfly/patternfly-design) repo will also need to be opened that includes changes to the `site.md` that assign the `code_doc` variable to the doc.md path.
 
-Note: you may need to go back and change the `site.md` in the repos folder to how it was previously after commiting and finishing your review/testing or it can lead to errors with jekyll not finding the files if you create a new branch that doesn’t include the `doc.md` you created previously. 
+**Note**: you may need to go back and change the `site.md` in the repos folder to how it was previously after commiting and finishing your review/testing or it can lead to errors with jekyll not finding the files if you create a new branch that doesn’t include the `doc.md` you created previously. 
 
 ## Adding code examples that are full pages
 
