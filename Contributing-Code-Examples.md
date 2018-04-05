@@ -109,7 +109,7 @@ Changes should then be reflected locally and can be reviewed/tested.
 ![login-dev-notes](https://user-images.githubusercontent.com/20052391/38382233-5279a7a6-38d7-11e8-8453-a39cabc3a85f.png)
 <br/><br/>
 
-Upon being satisfied with how the doc.md appears locally, changes can be saved and/or committed. Once the changes have been pushed up to your patternfly-org fork/clone, a PR can then be opened for review in the [patternfly-org](https://github.com/patternfly/patternfly-org) repo that includes the newly created `doc.md` file. 
+Upon being satisfied with how the `doc.md` appears locally, changes can be saved and/or committed. Once the changes have been pushed up to your patternfly-org fork/clone, a PR can then be opened for review in the [patternfly-org](https://github.com/patternfly/patternfly-org) repo that includes the newly created `doc.md` file. 
 
 **Note**: _Usage Notes_ and the _Disclaimer_ are apart of the pf-org code page template and will appear with the `doc.md` file. 
 
