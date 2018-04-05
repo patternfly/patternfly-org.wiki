@@ -58,6 +58,65 @@ Once the `code.md` file path is assigned to the `code_html` variable, it should 
 
 ![features-ex](https://user-images.githubusercontent.com/20052391/37804206-a4a5a954-2e09-11e8-9e94-314d8f3eb383.png)
 
+## Adding developer notes to code examples
+Some code examples on patternfly-org need additional information that is  relevant to the pattern from a technical standpoint as in the case of the context selector, login pages, and a few others. Including some developer documentation to the patternfly-org code examples for each applicable pattern will be helpful to developers consuming the components.
+
+For this example using the login page, a `doc.md` file should be created inside of  `source/code/application-framework/login-page/`
+
+<img width="228" alt="screen shot 2018-04-05 at 1 12 31 pm" src="https://user-images.githubusercontent.com/20052391/38382066-c1d67058-38d6-11e8-8b6e-92b25d328cfe.png">
+<br/><br/>
+
+The doc.md file should contain relevant and useful information and/or documentation that should be noted for that particular component such as the selector(s) involved, what it’s applied to, if it’s required, and a summary/general comments.
+
+<img width="542" alt="screen shot 2018-04-05 at 1 21 38 pm" src="https://user-images.githubusercontent.com/20052391/38382093-d7be483c-38d6-11e8-886b-5632929b9de8.png">
+<br/><br/>
+
+**Note**: Use the following html structure below as a template when setting up the `doc.md`:
+
+```
+<table class="pforg-code-usage-table">
+  <thead>
+    <tr>
+      <th>Selector</th>
+      <th>{.className}</th>
+    </tr>
+  </thead>
+  <tbody>
+  <tr>
+    <td>Applied to</td>
+    <td><code>{element}</code></td>
+  </tr>
+  <tr>
+    <td>Required</td>
+    <td><strong>{Yes/No}</strong></td>
+  </tr>
+  <tr>
+    <td>Summary</td>
+    <td>{Comments/Summary}</td>
+  </tr>
+  </tbody>
+</table>
+```
+ 
+To build and preview locally go to: 
+`repos/patternfly-design/pattern-library/application-framework/login-page/site.md` the `code_doc` variable should be assigned to the `doc.md` path. The site should then detect the local changes and rebuild.
+
+<img width="822" alt="screen shot 2018-04-05 at 1 26 36 pm" src="https://user-images.githubusercontent.com/20052391/38382204-3a466282-38d7-11e8-8a85-7a11cbbbcc8f.png">
+<br/><br/>
+
+Changes should then be reflected locally and can be reviewed/tested.
+
+![login-dev-notes](https://user-images.githubusercontent.com/20052391/38382233-5279a7a6-38d7-11e8-8453-a39cabc3a85f.png)
+<br/><br/>
+
+Upon being satisfied with how the doc.md appears locally, changes can be saved and/or committed. Once the changes have been pushed up to your patternfly-org fork/clone, a PR can then be opened for review in the [patternfly-org](https://github.com/patternfly/patternfly-org) repo that includes the newly created `doc.md` file. 
+
+**Note**: _Usage Notes_ and the _Disclaimer_ are apart of the pf-org code page template and will appear with the `doc.md` file. 
+
+A separate PR in the [patternfly-design](https://github.com/patternfly/patternfly-design) repo will also need to be opened that includes changes to the `site.md` that assign the `code_doc` variable to the doc.md path.
+
+Note: you may need to go back and change the `site.md` in the repos folder to how it was previously after commiting and finishing your review/testing or it can lead to errors with jekyll not finding the files if you create a new branch that doesn’t include the `doc.md` you created previously. 
+
 ## Adding code examples that are full pages
 
 Some patternfly components are full pages such as the login pages and others. The steps to add the code to patternfly-org are similar to what is documented previously with some variation. [Single Single On (SSO)](https://rawgit.com/patternfly/patternfly/master-dist/dist/tests/login-single-sign-on.html) will be used for this example. 
