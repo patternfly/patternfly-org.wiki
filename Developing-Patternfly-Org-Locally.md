@@ -43,12 +43,12 @@ A local development server can be quickly fired up by using the Gruntjs server t
 
     grunt serve
 
-This local server (i.e., [http://localhost:9002](http://localhost:9002)) has the advantage of having livereload integration. Thus, if you start the Gruntjs server, any changes you make to `.html` or `.less` files will be automatically reloaded into your browser and the changes reflected almost immediately. This has the obvious benefit of not having to refresh your browser and still be able to see the changes as you add or remove them from your development files.  Additionally, any changes made to Jekyll source files (`source/`) will trigger a Jekyll build.
+This local server (i.e., [http://localhost:9002/patternfly-org/](http://localhost:9002/patternfly-org/)) has the advantage of having livereload integration. Thus, if you start the Gruntjs server, any changes you make to `.html` or `.less` files will be automatically reloaded into your browser and the changes reflected almost immediately. This has the obvious benefit of not having to refresh your browser and still be able to see the changes as you add or remove them from your development files.  Additionally, any changes made to Jekyll source files (`source/`) will trigger a Jekyll build.
 
 ## Getting Started
 
 Asssuming you've completed the development setup, from a command line run:
 
 1. `grunt serve`
-1.  Visit [http://localhost:9002](http://localhost:9002)
+1.  Visit [http://localhost:9002/patternfly-org/](http://localhost:9002/patternfly-org/)
 
