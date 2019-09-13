@@ -25,4 +25,4 @@ Remove the line `  "latest": true,` from the previous version.
 
 Next, run `node ./scripts/checkoutVersion.js [version-name]`.
 
-Run `yarn develop` and check that the site looks good. Then run `yarn build` to make sure the whole site still builds, and that's it! Commit the submodules, push a PR, and you're done.
+Run `yarn develop` and check that the release notes are updated. Often React's is not. If it's not, [find the commit on Github](https://github.com/patternfly/patternfly-react/commits/master) that adds the release notes and `git checkout [commit-SHA1]` inside `packages/patternfly-4/_repos/patternfly-react`. Then run `yarn build` to make sure the whole site still builds, and that's it! Commit the submodules, push a PR, and you're done.
