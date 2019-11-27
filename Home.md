@@ -18,7 +18,7 @@ Then fork and clone down the repo:
 Run the code locally:
 
 1. `yarn install`
-2. `yarn start`
+2. `yarn start:pf4`
 
 To make content changes, edit Markdown files using a text editor, like Visual Studio Code. Once done, commit them:
 
