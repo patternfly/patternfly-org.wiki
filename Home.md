@@ -10,7 +10,7 @@ Then fork and clone down the repo:
 
 1. Click fork button in the top-right of https://github.com/patternfly/patternfly-org/
 2. `git clone https://github.com/YOUR-USERNAME/patternfly-org.git`
-3. `cd openshift-storybook`
+3. `cd patternfly-org`
 4. `git remote add upstream https://github.com/patternfly/patternfly-org.git`
 5. `git fetch upstream`
 6. `git checkout -b myNewBranch upstream/master`
