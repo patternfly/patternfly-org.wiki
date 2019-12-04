@@ -44,6 +44,20 @@ hideTOC: {true or false. If true, hides the table of contents that includes a li
 showTitle: {true or false. If true, show the title of the page}
 ---
 ```
+## Design snippet files
+Design snippets are short statements reflecting usage that get added at the top of component documentation pages. The following is an example of a design snippet file:
+
+```
+---
+reactComponentName: 'aboutmodal'
+coreComponentName: 'aboutmodalbox'
+---
+
+The **about modal** displays information about an application like product version number(s), as well as any appropriate legal text. Related design guidelines: [About modal](/design-guidelines/usage-and-behavior/about-modal)
+
+'''
+Note that the React and core component names must match the URL of these documentation pages exactly.
+
 
 ## Previewing your changes
 
