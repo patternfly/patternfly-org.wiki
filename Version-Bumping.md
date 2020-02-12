@@ -1,4 +1,3 @@
-# Version bumping
 There's two parts to bumping our docs for patternfly.org, and a third to promote staging.patternfly.org to patternfly.org.
 
 ## 1. Bump the submodules
