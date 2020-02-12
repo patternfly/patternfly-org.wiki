@@ -1,6 +1,10 @@
-@redallen has written a script to help with bumping the patternfly-next and patternfly-react versions for the documentation section of the website.
+# Version bumping our docs
+There's two parts to bumping our docs for patternfly.org, and a third to promote staging.patternfly.org to patternfly.org.
 
-First, add an entry to the `packages/patternfly-4/static/versions.json` file:
+## 1. Bump the submodules
+@redallen has written a script to help with this. 
+
+1. Add an entry to the `packages/patternfly-4/static/versions.json` file using the recently promoted packages (or the latest prerelease for the time being):
 ```
 {
   "name": "2019.07",
@@ -21,8 +25,24 @@ First, add an entry to the `packages/patternfly-4/static/versions.json` file:
 },
 ```
 
-Remove the line `  "latest": true,` from the previous version.
+Remember to remove the line `"latest": true,` from the previous version.
 
-Next, cd into `packages/patternfly-4/` and run `node ./scripts/checkoutVersion.js [version-name]`.
+2. Run `node ./scripts/checkoutVersion.js [version-name]`. This should bump the submodules.
+3. Verify the following:
+ - `packages/patternfly-4/patternfly-next/package.json` has latest `@patternfly/patternfly` version
+ - `packages/patternfly-4/patternfly-react/RELEASE-NOTES.md` has latest release notes. If it does not, `cd packages/patternfly-4/patternfly-react && git fetch && git merge origin/master`
+ - `packages/patternfly-4/package.json` has latest `@patternfly/patternfly` version
 
-Run `yarn develop` and check that the release notes are updated. Often React's is not. If it's not, [find the commit on Github](https://github.com/patternfly/patternfly-react/commits/master) that adds the release notes and `git checkout [commit-SHA1]` inside `packages/patternfly-4/_repos/patternfly-react`. Then run `yarn build` to make sure the whole site still builds, and that's it! Commit the submodules, push a PR, and you're done.
+## 2. Install correct packages, verify, and push to gatsby-theme-patternfly-org branches
+1. Once the submodules are correct, run `yarn install` to install the latest patternfly-next and patternfly-react dependencies.
+2. Run `yarn develop:org` and fix any problems that may occur. It's okay if the problems are in patternfly-next or patternfly-react. You can `cd packages/patternfly-4/patternfly-{next,react}` and commit to fix them.
+3. Push submodules to the gatsby-theme-patternfly-org branch. `cd packages/patternfly-4/patternfly-next && git push origin HEAD:gatsby-theme-patternfly-org` and `cd ../patternfly-react && git push origin HEAD:gatsby-theme-patternfly-org`
+4. Push org changes to a branch and open a PR. Once merged, CircleCI will deploy it to staging.patternfly.org
+
+## 3. Verify staging and promote
+1. Verify staging.patternfly.org works and has latest release notes. Have patternfly-next and patternfly-react leads verify the changes from this milestone work on the site.
+2. Login to AWS and copy the entire staging-patternfl-org bucket to patternfly-org. Once completed, invalidate the cache in Cloudfront for our patternfly-org distribution.
+3. Verify the bucket link and patternfly.org works
+4. Go home
+
+## 
