@@ -10,16 +10,15 @@ Then fork and clone down the repo:
 
 1. Click fork button in the top-right of https://github.com/patternfly/patternfly-org/
 2. `git clone https://github.com/YOUR-USERNAME/patternfly-org.git`
-3. `git submodule update --init`
-4. `cd patternfly-org`
-5. `git remote add upstream https://github.com/patternfly/patternfly-org.git`
-6. `git fetch upstream`
-7. `git checkout -b myNewBranch upstream/master`
+3. `cd patternfly-org`
+4. `git remote add upstream https://github.com/patternfly/patternfly-org.git`
+5. `git fetch upstream`
+6. `git checkout -b myNewBranch upstream/master`
 
 Run the code locally:
 
 1. `yarn install`
-2. `yarn start:pf4`
+2. `yarn start`
 
 To make content changes, edit Markdown files using a text editor, like Visual Studio Code. Once done, commit them:
 
@@ -27,6 +26,3 @@ To make content changes, edit Markdown files using a text editor, like Visual St
 2. `git commit -m "What I'm changing"`
 3. `git push origin`
 4. Open a PR using the link Github sends you!
-
-
-
