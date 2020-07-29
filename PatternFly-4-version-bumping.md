@@ -25,11 +25,11 @@ There's two steps to updating patternfly.org. The first is to update the documen
 
 Remember to remove the line `"latest": true,` from the previous version.
 
-2. Update `packages/v4/package.json`'s `"@patternfly/react-docs": "4.21.6",` to the latest react-docs release. This should grab all the newly released `@patternfly/*` versions. Verify that the docs are up to date using `yarn start`. A good section to check is the release notes.
+2. Update `packages/v4/package.json`'s `"@patternfly/react-docs": "4.21.6",` to the latest react-docs release. This should grab all the newly released `@patternfly/*` versions. Install it with `yarn install. Verify that the docs are up to date using `yarn start`. Good sections to check are the release notes.
 
 3. Open + merge the PR.
 
 ## 2. Verify staging and promote
-1. Verify staging.patternfly.org works and has latest release notes. Have patternfly-next and patternfly-react leads verify the changes from this milestone work on the site.
-2. Login to AWS and copy the entire staging-patternfl-org bucket to patternfly-org. Once completed, invalidate the cache in Cloudfront for our patternfly-org distribution.
-3. Verify the bucket link and patternfly.org works
+1. Verify staging.patternfly.org works and has latest release notes. Have patternfly and patternfly-react leads verify the changes from this milestone work on the site.
+2. Login to AWS and copy the entire staging-patternfly-org bucket to patternfly-org. Once completed, invalidate the cache in Cloudfront for our patternfly-org distribution.
+3. Verify that patternfly.org works
