@@ -25,7 +25,7 @@ There's two steps to updating patternfly.org. The first is to update the documen
 
 Remember to remove the line `"latest": true,` from the previous version.
 
-2. Update `packages/v4/package.json`'s `"@patternfly/react-docs": "4.21.6",` to the latest react-docs release. This should grab all the newly released `@patternfly/*` versions. Install it with `yarn install. Verify that the docs are up to date using `yarn start`. Good sections to check are the release notes.
+2. Update `packages/v4/package.json`'s `"@patternfly/react-docs": "4.21.6",` to the latest react-docs release. This should grab all the newly released `@patternfly/*` versions. Install it with `yarn install`. Verify that the docs are up to date using `yarn start`. Good sections to check are the release notes.
 
 3. Open + merge the PR.
 
