@@ -29,6 +29,8 @@ Before you can contribute content, you’ll need to set up your code editor and 
 4. Once you created your account and logged in, go to the [patternfly-org GitHub repo](https://www.github.com/patternfly/patternfly-org).  
 5. In the top right-corner under your GitHub icon, click **Fork**. 
 
+![](https://www.patternfly.org/v4/images/image-1-fork.add1284a28b68370508927cfc6d6cc72.png)
+
 <img src="./image-1-fork.png" alt="fork button in PatternFly-org repo" />    
 
 6. Add a folder on your computer to store the repo content. For example, you can create a _GitHub_repos_ folder in Documents to store the patternfly-org repo content. 
