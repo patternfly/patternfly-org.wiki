@@ -2,7 +2,7 @@ There's two steps to updating patternfly.org. The first is to update the documen
 
 ## 1. Bump versions
 
-1. Add an entry to the `packages/gatsby-theme-patternfly-org/versions.json` file using the recently promoted (or soon to be promoted) packages:
+1. Add an entry to the `packages/theme-patternfly-org/versions.json` file using the recently promoted (or soon to be promoted) packages:
 ```
 {
   "name": "2019.07",
