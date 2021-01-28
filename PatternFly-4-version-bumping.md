@@ -31,5 +31,5 @@ Remember to remove the line `"latest": true,` from the previous version.
 
 ## 2. Verify staging and promote
 1. Verify staging.patternfly.org works and has latest release notes. Have patternfly and patternfly-react leads verify the changes from this milestone work on the site.
-2. Login to AWS and copy the entire staging-patternfly-org bucket to patternfly-org. Once completed, invalidate the cache in Cloudfront for our patternfly-org distribution.
+2. Login to AWS and navigate to S3, open the patternfly-org-staging link & copy the entire bucket's contents to patternfly-org. Once completed, invalidate the cache in Cloudfront for our patternfly-org distribution by creating a new invalidation with simply `*`.
 3. Verify that patternfly.org works
