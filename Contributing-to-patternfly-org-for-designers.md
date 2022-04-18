@@ -31,7 +31,7 @@ Before you can contribute content, you’ll need to set up your code editor and 
 
 <img src="./img/image-1-fork.png" alt="fork button in PatternFly-org repo" />    
 
-6. Add a folder on your computer to store the repo content. For example, you can create a _GitHub_repos_ folder in Documents to store the patternfly-org repo content.
+6. Add a folder on your computer to store the repo content. For example, you can create a _repos_ folder in Documents to store the patternfly-org repo content.
 
 ## Step 3: Get patternfly-org on your local
 You’ll only need to set up your local contribution environment once. Open your computer’s terminal and follow these steps:
@@ -67,7 +67,7 @@ If you’re editing an existing PR:
 
 3. If GitHub shows merge conflicts, type `git pull upstream main` and press **Enter**.
 
-4. Edit files by typing  `code .` and pressing **Enter**. This will open your Visual Studio Code (if this doesn’t work, you can manually open the VIsual Studio Code app).
+4. Edit files by typing  `code .` and pressing **Enter**. This will open your Visual Studio Code (if this doesn’t work, you can manually open the Visual Studio Code app).
 
 ## Step 5: Create or edit a file
 
@@ -117,9 +117,19 @@ Your `{topic-name}.md` file must contain the following front matter code at the 
 
 ```
 ---
-id: {Your topic name}
-section: {Where this lives in the above structure, e.g. "components"}
-related: {A comma-separated list of related components}
+id: Your topic name
+section: Where this lives in the above structure, e.g. "components"
+related: A comma-separated list of related components
+---
+```
+
+For example, if you wanted to create a new file for the data list component, it would look like this:
+
+```
+---
+id: Data list
+section: components
+related: ['Table']
 ---
 ```
 
@@ -185,9 +195,9 @@ Once you’re finished making changes, stage them in Visual Studio Code:
 
     a. Type `git status` and press **Enter**. This should list the same files that were listed in your “changes” tab in VS. If there aren’t any errors, continue to the next step.
 
-    b. Type  `git commit -m ‘title of your PR’` and press **Enter**. You can edit this title later in GitHub if necessary, but it must be placed between single quote marks ( ‘ ) for now. Be sure to type these single quote marks—copy/pasting them from this page won’t register correctly.
+    b. Type  `git commit -m ‘title of your PR’` and press **Enter**. For example, if you are creating a PR to make edits to the table component design guidelines, you could tupe `git commit -m 'changes to table guidelines'`. You can edit this title later in GitHub if necessary, but it must be placed between single quote marks ( ‘ ) for now. Be sure to type these single quote marks—copy/pasting them from this page won’t register correctly.
 
-    c. Type `git push origin --set-upstream [name of your branch]` and press **Enter**.
+    c. Type `git push origin --set-upstream [name of your branch]` and press **Enter**. For example `git push origin --set-upstream iss1234`
 
 ## Step 10: Create a pull request
 
