@@ -38,7 +38,7 @@ You’ll only need to set up your local contribution environment once. Open your
 
 1. Type `pwd` and press **Enter**. This tells you where you’re located within your computer, like which directory you’re in and what files are listed there.
 
-2. Change directories based on where you want to install the repo. For example, if you want to install to `/Users/zallen/repos`, type `mkdir -p repos`, press **Enter**, type `cd repos`, and press **Enter**.
+2. Change directories based on where you want to install the repo. For example, if you want to install to /Users/zallen/repos, type `mkdir -p repos`, press **Enter**, type `cd repos`, and press **Enter**.
 
 3. Type  `git clone`, followed by your patternfly-org GitHub URL. Example: `git clone https://github.com/yourGitHubname/patternfly-org.git`
 
