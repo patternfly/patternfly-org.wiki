@@ -27,17 +27,18 @@ BBefore you can contribute content, you’ll need to set up your code editor and
 
 1. Add a folder in your computer’s Documents folder to store the repository content, and name it “repos”. 
 
-Now, you’ll have to set up your local contribution environment. You will only need to do this once. Open your computer’s terminal and follow these steps:
+3. [Create a GitHub account](https://github.com/) if you don’t already have one.
+4. Once you created your account and logged in, go to the [patternfly-org GitHub repo](https://www.github.com/patternfly/patternfly-org).  
+5. In the top right-corner under your GitHub icon, click **Fork**. Add a folder on your computer to store the repo content. For example, you can create a _repos_ folder in your computer's Documents to store the patternfly-org repo content.
 
 2. Type `pwd` and press **Enter**. This tells you where you’re located within your computer, like which directory you’re in and what files are listed there.
 
-2. Change directories based on where you want to install the repo. For example, if you want to install to `/Users/zallen/documents/repos`, type `cd documents`, press **Enter**, type `mkdir -p repos`, press **Enter**, type `cd repos`, and press **Enter**.
-
-3. Type  `git clone`, followed by your patternfly-org GitHub URL. Example: `git clone https://github.com/yourGitHubname/patternfly-org.git`. For Example, if your github name is **mmenestr**, you would type in: `git clone https://github.com/mmenestr/patternfly-org.git`
+## Step 3: Get patternfly-org on your local
+You’ll only need to set up your local contribution environment once. Open your computer’s terminal and follow these steps:
 
     When submitting the command, you may get a pop-up prompting you to install something. If you do, click Install and follow the instructions from there.
 
-    <img src="./img/pop-install.png" alt="installation pop up in VSC" width="358" />   
+2. Change directories based on where you want to install the repo. For example, if you want to install to /Users/zallen/repos, type `mkdir -p repos`, press **Enter**, type `cd repos`, and press **Enter**.
 
     Once you're done installing, re-type the following command, remembering to replace “yourGitHubname” with your GitHub name:  `git clone https://github.com/yourGitHubname/patternfly-org.git`, Press **Enter**.
 
