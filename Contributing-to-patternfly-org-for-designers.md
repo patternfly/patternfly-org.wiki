@@ -288,9 +288,9 @@ Once you’re finished making changes, stage them in Visual Studio Code:
  
    b. Type  `git commit -m ‘title of your PR’` and press **Enter**. For example, if you are creating a PR to make edits to the table component design guidelines, you could tupe `git commit -m 'changes to table guidelines'`. You can edit this title later in GitHub if necessary, but it must be placed between single quote marks ( ‘ ) for now. Be sure to type these single quote marks—copy/pasting them from this page won’t register correctly.
  
-    ** If this is your first time creating a PR, you may get one of two error messages when submitting this command:**
+    **If this is your first time creating a PR, you may get one of two error messages when submitting this command:**
 
-     1. **First  possibility:** “Author identity unknown”
+     1. **First  possibility:** `Author identity unknown`
  
      <img src="./img/author-identity-unknown.png" alt="terminal error message" width="814" />     
  
@@ -298,7 +298,7 @@ Once you’re finished making changes, stage them in Visual Studio Code:
 `git config --global user.email “you@example.com” `, and press **Enter**. Replace _you@example.com_ with the email you used to create your GitHub account.
    - Then type `git confit --global user.name “Your name” , and press **Enter**. Replace _your name_ with your GitHub username.
 
-   </br>
+   </br> </br>
   
    2. **Second possibility**: `fatal: unable to auto-detect email address (got ‘_____’)`. Do not panic, this just means you need to log into your GitHub account within the terminal. **IMPORTANT!** You will not be able to log in using your regular github password. You will need to create a personal access token for the password portion of the login. To do this, follow these [token instructions](https://docs.github.com/en/authentication/keeping-your-account-and-data-secure/creating-a-personal-access-token).
   
