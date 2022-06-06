@@ -34,7 +34,7 @@ Now, you’ll have to set up your local contribution environment. You will only 
 2. Change directories based on where you want to install the repo. To install to `/Users/username/documents/repos`, type `cd documents`, press **Enter**, type `mkdir -p repos`, press **Enter**, type `cd repos`, and press **Enter**.
  
 3. Type  `git clone`, followed by your patternfly-org GitHub URL. 
-**For Example**, if your github name is **mmenestr**, you would type in: `git clone https://github.com/mmenestr/patternfly-org.git`
+**For example**, if your github name is **mmenestr**, you would type in: `git clone https://github.com/mmenestr/patternfly-org.git`
  
    a. When submitting the command, you may get a pop-up prompting you to install something. If you do, click Install and follow the instructions from there.
  
@@ -122,7 +122,7 @@ In order to make changes or additions to PatternFly design guidelines, you will 
   
       **If your folder lives in Users/username/repos/patternfly-org, here are the commands you should enter:**
  
-      1. `cd repos` . This navigates to the repos folder your patternfly-org folder lives in.
+      1. `cd repos`. This navigates to the repos folder your patternfly-org folder lives in.
       2. `cd patternfly-org`. This navigates to the patternfly-org folder.
       3. `git checkout main`. This checkout command will start you off in the correct branch - the main PatternFly branch that you will be working off of.
  
@@ -134,18 +134,18 @@ In order to make changes or additions to PatternFly design guidelines, you will 
       4. `git checkout main`
  
 3. In your terminal, enter commands to grab the most updated version of the main branch:
-   1. `git fetch upstream` . This fetches the latest changes from the main branch.
+   1. `git fetch upstream`. This fetches the latest changes from the main branch.
    2. `git merge upstream/main`. This merges the latest changes to your local branch.
    3. `git push`
  
 
    If this is your first time creating a PR, one of two things may occur:
   
-   1. **First possibility:**  You may get the following pop up when doing “git push”. If so, click “Allow”.
+   1. **First possibility:**  You may get the following pop up when doing `git push`. If so, click **Allow**.
  
       <img src="./img/allow.png" alt="git hub pop up in csv" width="421" />
  
-       Then click “Authorize Visual-Studio-Code” if/when prompted.
+       Then click **Authorize Visual-Studio-Code** if/when prompted.
  
        <img src="./img/authorize-vsc.png" alt="authorize vsc pop up" width="593" />
  
