@@ -305,7 +305,7 @@ Once you’re finished making changes, stage them in Visual Studio Code:
  
      - To solve this, type:
 `git config --global user.email “you@example.com” `, and press **Enter**. Replace _you@example.com_ with the email you used to create your GitHub account.
-   - Then type `git confit --global user.name “Your name” , and press **Enter**. Replace _your name_ with your GitHub username.
+   - Then type `git config --global user.name “Your name” , and press **Enter**. Replace _your name_ with your GitHub username.
 
    </br> </br>
   
