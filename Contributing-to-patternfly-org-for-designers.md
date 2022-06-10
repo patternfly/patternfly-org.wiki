@@ -46,15 +46,24 @@ Now, you’ll have to set up your local contribution environment. You will only 
  
 5. Type `git remote add upstream https://github.com/patternfly/patternfly-org.git` and press **Enter**.
  
-## Step 3: Open up patternfly-org in your VSC
+## Step 3: Prepare your VSC
  
 1. To get your VSC ready, you will want to open up the patternfly-org file in your local computer. To do this, Go to File > Open.
  
-<img src="./img/file-open.png" alt="Open in File dropdown" width="464" />
+   <img src="./img/file-open.png" alt="Open in File dropdown" width="464" />
  
 2. From there, the following finder menu should pop-up. Look for your local “patternfly-org” folder, and press **Open**. This will open up the right files inside your VSC.
  
-<img src="./img/file-patternfly-org.png" alt="patternfly-org folder in finder" width="900" />
+   <img src="./img/file-patternfly-org.png" alt="patternfly-org folder in finder" width="900" />
+
+3. To configure your VSC so that all your changes are saved automatically, go to your VSC Settings via: Code > Preferences > Settings.
+
+   <img src="./img/settings.png" alt="navigating to VSC settings menu" width="549" />
+
+4. Once on the Settings window, you should see a "Files: Auto Save" section set to "off". Open the dropdown menu and select "afterDelay". Now everytime you make a change, it will save automatically.
+
+   <img src="./img/auto-save.png" alt="navigating to VSC settings menu" width="393" />
+
  
 # Preparing for PR creation
  
@@ -224,7 +233,7 @@ If you're creating a new file, name it **[design].md** in Visual Studio Code, re
  
 <img src="./img/new-folder.png" alt="new folder menu" width="495" />
  
-3. Inside this folder, create an “img” folder, and an md file named after the component you will be adding guidelines to. All Markdown file names should be in lowercase with dashes in place of spaces.
+3. Inside this folder, create (1) an md file named after the component you will be adding guidelines to (For example, "testing-test.md") and (2) a folder titled "img" where you will be storing all the images inserted in the guidelines. All Markdown file names should be in lowercase with dashes in place of spaces.
  
 **For example:** if you are creating guidelines for a component called “testing-test”,  your file structure would look like this:
  
