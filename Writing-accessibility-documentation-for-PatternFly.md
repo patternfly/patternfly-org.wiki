@@ -6,7 +6,7 @@ Your accessibility documentation should generally follow the [design guidelines 
 
 ### Keyboard inputs
 
-When referencing specific inputs on a keyboard, wrap each input in a `kbd` element and capitalize the first letter of each word of the input. When referencing a combination of inputs, place each input in its own `kbd` element with a "+" between them.
+Wrap each keyboard input in a `kbd` element and capitalize the first letter of each word of the input when referencing specific inputs on a keyboard. Place each input in its own `kbd` element with a "+" between them when referencing a combination of inputs.
 
 Example:
 
@@ -14,15 +14,14 @@ Example:
 >
 >Pressing `<kbd>Right Arrow</kbd>` should...
 
-### Person first language
+### Person-first language
 
-When referring to specific types of users in your documentation, use person first language. This places emphasis on the person before the assistive technology, disability, or limitation. 
+Use person-first language when referring to specific types of users in your documentation. This places emphasis on the person, rather than the disability or assistive technology.
 
-Example: 
-
->Users interacting via keyboard...
->
->Users with a color deficiency...
+| Do | Don't |
+|:--|:--|
+| "Users interacting via keyboard..." | "Keyboard users..." |
+| "Users with a color deficiency..." | "Colorblind users..." |
 
 ## General structure
 
