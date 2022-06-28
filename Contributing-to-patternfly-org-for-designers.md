@@ -179,7 +179,7 @@ In order to make changes or additions to PatternFly design guidelines, you will 
 3. Edit files in your Visual Studio Code (VSC) application.
  
  
-## Step 5: Create or edit a file
+## Step 7: Create or edit a file
  
 Design guidelines are stored with other website content in the patternfly-org GitHub repo. Files in this repo adhere to the following file structure:
  
