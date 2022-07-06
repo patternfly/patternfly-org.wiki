@@ -35,6 +35,8 @@ Be sure to include the following import line before the first section of your co
 
 This section serves as a list of instructions that consumers must follow in order to implement the component in an accessible manner. This should generally only include instructions that apply to the most standard use of the component. More specific use-case information should instead be placed in the appropriate customization sections or under additional considerations.
 
+Instructions should be broken into separate lists for general instructions, those that apply only to the PatternFly React library, and those that apply only to the HTML/CSS library.
+
 Consumers should be able to read only this section and still be able to ensure they are implementing the component in an accessible manner. All other sections of the accessibility documentation should serve as additional reading that expands upon this section with more detailed explanation or provides additional information.
 
 Avoid detailing how the component achieves a specific accessibility functionality or why something should be done, and instead only state what a consumer should do.
@@ -49,6 +51,14 @@ Example:
 >To implement an accessible PatternFly **componentName**:
 >
 >- Provide a unique and descriptive title.
+>
+>For the PatternFly React library:
+>
+>- Pass in the `exampleProp` prop...
+>
+>For the HTML/CSS library:
+>
+>- Pass in the `exampleAttribute` attribute...
 
 ### Testing
 
@@ -86,7 +96,7 @@ Example:
 >
 >| Prop | Applied to | Reason | 
 >|---|---|---|
->| propName | ComponentName | Reason for using propName |
+>| `propName` | `ComponentName` | Reason for using propName |
 
 ### HTML/CSS customization
 
@@ -100,8 +110,8 @@ Example:
 >
 >| Attribute or class | Applied to | Reason | 
 >|---|---|---|
->| attribute-name | selector | Reason for using attribute-name |
->| class="class-name" | selector | Reason for using class |
+>| `attribute-name` | `selector` | Reason for using attribute-name |
+>| `class="class-name"` | `selector` | Reason for using class |
 
 ### Additional considerations
 
@@ -129,6 +139,6 @@ If there are no resources to include, this section can be omitted.
 
 Example:
 
->To read more about accessibility with a componentName, refer to the resources listed below.
+>To read more about accessibility with a componentName, refer to the following resources:
 >
 >- A resource link
