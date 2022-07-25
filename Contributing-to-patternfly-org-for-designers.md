@@ -186,8 +186,9 @@ Design guidelines are stored with other website content in the patternfly-org Gi
 ```
 ├── packages
 │   └── v4
-|       └── src
+|       └── patternfly-docs
 |           └── content
+|               └── accessibility
 |               └── contribute
 │               └── design-guidelines
 |                   └── charts
