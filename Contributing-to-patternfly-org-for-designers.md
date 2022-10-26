@@ -274,7 +274,7 @@ To ensure high-quality images in the final documentation, export sketch images a
 1. Drag the exported image file into the img folder for the component. If you are replacing an existing image, click “Replace” when the pop up comes up.
 2. In the markdown file for the component, type in the following HTML tag where you want to add the picture (make sure to edit the filename, accessibility text, and width for each of your images):
  
-`<img src="./img/filename.png" alt="accessibility text describing the image" width="width of the sketch artboard ONLY IF LESS THAN 832px"/>`
+`<img src="./img/filename.png" alt="accessibility text describing the image" width="width of the sketch artboard"/>`
  
 For example, if you want to add an image called “alert-types.png”, you image tag might look like this:
  
