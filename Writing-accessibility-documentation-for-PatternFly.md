@@ -68,7 +68,7 @@ Consumers should be able to check off each test item that applies to their use-c
 
 Example:
 
->At a minimumm, a PatternFly componentName should meet the following criteria:
+>At a minimum, a PatternFly componentName should meet the following criteria:
 >
 >```
 ><List isPlain>
