@@ -82,36 +82,46 @@ Example:
 ></List>
 >```
 
-If you would like to use an inline code block within the checkbox label or description, be sure to wrap the content in a `<code class="ws-code">...</code>` element. This will apply consistent styling for inline code blocks with other PatternFly pages.
+If you would like to use an inline code block within the checkbox label or description, be sure to wrap the content in a `<code className="ws-code">...</code>` element. This will apply consistent styling for inline code blocks with other PatternFly pages.
 
 ### React customization
 
-This section should only refer to the PatternFly React library. It should usually only include a table of the various React props that can be passed in and/or customized, and which can affect accessibility. Code blocks or any additional information regarding the props can also be included after the table.
+This section should only refer to the PatternFly React library. It should usually only include a table of the various React props that can be passed in and/or customized, and which can affect accessibility. If a prop should have a value passed into it, the "Prop" column should include a placeholder value that describes what should be passed in.
+
+Code blocks or any additional information regarding the props can also be included after the table.
 
 Consumers should be able to read this section and understand how a specific prop should be used and how it will affect accessibility when they pass it in or customize it. They should also be able to utilize the information in this section if their use-case isn't entirely covered by the first two sections or if they want further information about a specific prop.
 
 Example:
 
->Various React props have been provided for more fine-tuned control over accessibility.
+>The following React props have been provided for more fine-tuned control over accessibility.
 >
 >| Prop | Applied to | Reason | 
 >|---|---|---|
->| `propName` | `ComponentName` | Reason for using propName |
+>| `propName="[a placeholder value]"` | `ComponentName` | Reason for using propName |
+>| `isPropName` | `ComponentName` | Reason for using isPropName |
+
+If there are no React props to list in this section, the content of this section should be, "A/an [component] does not have any further React props for accessibility."
 
 ### HTML/CSS customization
 
-This section should only refer to the HTML/CSS library. It should usually only include a table of the various attributes and classes that a consumer can use and which can affect accessibility. Code blocks or any additional information regarding the attributes or class names can also be included after the table.
+This section should only refer to the HTML/CSS library. It should usually only include a table of the various attributes and classes that a consumer can use and which can affect accessibility. If an attribute should have a value passed into it, the "Attribute or class" column should include a placeholder value that describes what should be passed in.
+
+Code blocks or any additional information regarding the attributes or class names can also be included after the table.
 
 Consumers should be able to read this section and understand how a specific attribute or class name should be used and how it will affect accessibility when they use it. They should also be able to utilize the information in this section if their use-case isn't entirely covered by the first two sections or if they want further information about a specific attribute/class name.
 
 Example:
 
->Various HTML attributes and PatternFly classes can be used for more fine-tuned control over accessibility.
+>The following HTML attributes and PatternFly classes can be used for more fine-tuned control over accessibility.
 >
 >| Attribute or class | Applied to | Reason | 
 >|---|---|---|
->| `attribute-name` | `selector` | Reason for using attribute-name |
+>| `attribute-name="[a placeholder value]"` | `selector` | Reason for using attribute-name |
+>| `another-attribute` | `selector` | Reason for using another-attribute |
 >| `class="class-name"` | `selector` | Reason for using class |
+
+If there are no HTML/CSS attributes or classes to list in this section, the content of this section should be, "A/an [component] does not have any further HTML/CSS attributes or classes for accessibility."
 
 ### Additional considerations
 
