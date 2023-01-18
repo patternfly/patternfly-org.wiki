@@ -35,7 +35,7 @@ When designing illustrations, we want to ensure simplicity, while maintaining cl
 * Border-none
 * Shadow: Color #151515, Opacity 10%, adjust x-y accordingly
 
-3. When using colors, ensure they align with PatternFly colors.   For more information or other color variants, visit [PatterFly color guidelines](https://www.patternfly.org/v4/guidelines/colors/#primary-colors). The following are a set of default colors to use:
+3. When using colors, ensure they align with PatternFly colors.   For more information or other color variants, visit [PatternFly color guidelines](https://www.patternfly.org/v4/guidelines/colors/#primary-colors). The following are a set of default colors to use:
 
 * Red (failure): #C9190B
 * Green (success): #3E8635
