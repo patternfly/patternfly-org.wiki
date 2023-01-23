@@ -1,4 +1,4 @@
-New components will automatically be discovered and added to the website navigation using the information provided in the front matter that lives in the header of each Markdown (.md) file that describes the component. This front matter includes the component’s ID, or name, and the section of the site where it should appear.
+New components will automatically be discovered and added to the website navigation using the information provided in the front matter that lives in the header of each Markdown (.md) file that describes the component. This front matter includes the component’s ID or name and the section of the site where it should appear.
 
 ```
 ---
