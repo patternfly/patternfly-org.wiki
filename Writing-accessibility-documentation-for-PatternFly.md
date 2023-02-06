@@ -2,7 +2,7 @@ Accessibility documentation is meant to help consumers improve accessibility for
 
 ## Content architecture
 
-Your accessibility documentation should generally follow the [design guidelines content architecture](/ux-writing/writing-design-guidelines-for-patternfly#content-architecture), with the below additions.
+Your accessibility documentation should generally follow the [design guidelines formatting](https://www.patternfly.org/v4/ux-writing/writing-design-guidelines-for-patternfly#formatting), with the below additions.
 
 ### Keyboard inputs
 
@@ -30,6 +30,10 @@ Your documentation should follow a defined structure of headings and sections, w
 Be sure to include the following import line before the first section of your content:
 
 `import { Checkbox, List, ListItem } from '@patternfly/react-core';`
+
+If you need to insert links in the "Testing" section of the documentation, include the following import as well:
+
+`import { Link } from '@patternfly/documentation-framework/components/link/link';`
 
 ### Accessibility
 
@@ -64,6 +68,8 @@ Example:
 
 This section provides a checklist of self-evaluated tests that can be checked against an implementation of the component. Each checklist item can include additional information or can expand upon why a particular test matters. This section can also include items from the previous section, and should only include tests for the most standard use of the component.
 
+When inserting links in testing item labels or descriptions, be sure to use the `<Link>` component that is imported from the documentation framework.
+
 Consumers should be able to check off each test item that applies to their use-case in order to ensure their use of the component is functioning in as accessible a manner as possible.
 
 Example:
@@ -82,7 +88,19 @@ Example:
 ></List>
 >```
 
-If you would like to use an inline code block within the checkbox label or description, be sure to wrap the content in a `<code className="ws-code">...</code>` element. This will apply consistent styling for inline code blocks with other PatternFly pages.
+If you would like to use an inline code block within the checkbox label or description, be sure to wrap the content in a `<code className="ws-code">...</code>` element. This will apply consistent styling for inline code blocks with other PatternFly pages. When inserting other HTML elements in either the testing item label or description, you must wrap the passed in content inside of a `<span>` element. For example:
+
+>```
+><List isPlain>
+>  <ListItem>
+>    <Checkbox 
+>      id="componentName-a11y-checkbox-1" 
+>      label={<span>A label that mentions the <kbd>Escape</kbd> key.</span>} 
+>      description={<span>A description that links to <Link href="/some/link">another component</Link>.</span>} 
+>    />
+>  </ListItem>
+></List>
+>```
 
 ### React customization
 
