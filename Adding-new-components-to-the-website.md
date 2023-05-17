@@ -22,6 +22,14 @@ Summaries should be short (1-2 sentences) and give readers a quick overview the 
 
 Illustrations provide a visual that will help consumers identify the component when they do not know its name. For that reason they should be simple and distinct. Guidelines for creating component illustrations are included below. 
 
+Finally, add the new image to the index file within that folder as this is what allows them to be shared to the other files that build out the component gallery: `packages/v4/patternfly-docs/images/component-illustrations/index.js`. For each image, there is an entry in the form:
+
+```
+export { default as <component_name> } from './<image-name>.png';
+```
+The component name and the image name must match and be consistent with the component as it is named in the Markdown file for that component.
+
+
 ## Creating component illustrations
 You should use a graphics tool like Sketch or Figma for creating illustrations. If you are using Sketch, add your new illustration to the [master component illustrations file on Sketch Cloud](https://www.sketch.com/s/7bec720b-7f77-4f22-99a1-a48735c0b147).
 
