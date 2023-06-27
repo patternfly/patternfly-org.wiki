@@ -22,7 +22,7 @@ Summaries should be short (1-2 sentences) and give readers a quick overview the 
 
 Illustrations provide a visual that will help consumers identify the component when they do not know its name. For that reason they should be simple and distinct. Guidelines for creating component illustrations are included below. 
 
-Finally, add the new image to the index file within that folder as this is what allows them to be shared to the other files that build out the component gallery: `packages/v4/patternfly-docs/images/component-illustrations/index.js`. For each image, there is an entry in the form:
+Finally, add the new image to the index file within that folder as this is what allows them to be shared to the other files that build out the component gallery: `packages/patternfly-docs/images/component-illustrations/index.js`. For each image, there is an entry in the form:
 
 ```
 export { default as <component_name> } from './<image-name>.png';
