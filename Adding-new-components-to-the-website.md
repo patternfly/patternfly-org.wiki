@@ -9,7 +9,7 @@ section: Where this lives in the above structure, e.g. "components"
 
 Each component will also need a related [illustration](#Creating-component-illustrations), which will appear in the component catalog view, and summary text, which describes the component and will appear at the top of the component page in all views.
 
-The image file link and summary text must be added to the following file: `/packages/v4/patternfly-docs/components-data.json`. In this file, you will find an entry for each component in the following format:
+The image file link and summary text must be added to the following file: `packages/documentation-site/patternfly-docs/pages/landing-pages/components/components-data.json`. In this file, you will find an entry for each component in the following format:
 
 ```
 “<component-name>": {
