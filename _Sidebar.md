@@ -6,7 +6,7 @@
 
 ## Contributing
 * [Contribution guide](https://github.com/patternfly/patternfly-org/wiki/Contribution-guide)
-* [Writing for PatternFly.org](https://github.com/patternfly/patternfly-org/wiki/Writing-for-PatternFly.org)
+* [Guidelines for PatternFly.org content](https://github.com/patternfly/patternfly-org/wiki/Guidelines-for-PatternFly.org-content)
 * [Accessibility documentation](https://github.com/patternfly/patternfly-org/wiki/Writing-accessibility-documentation-for-PatternFly)
 
 ## Previous PatternFly versions 
