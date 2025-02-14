@@ -1,6 +1,3 @@
-
-# First-time setup 
-
 **Note:** [You can refer to this resource to learn about GitHub terminology and concepts](https://github.com/patternfly/patternfly-design/wiki/Understanding-GitHub-Concepts).
 
 If you've never contributed to `patternfly-org` before, you will need to complete the following steps before getting started:
