@@ -1,11 +1,8 @@
 **Note:** This guide is primarily intended to instruct designers on proper GitHub usage.
 
-1. [Creating a branch for your PR](#step-1-creating-a-branch-for-your-pr)
-1. [Creating and editing files](#step-2-creating-and-editing-files)
-1. [Staging and committing changes](#step-3-staging-and-commiting-changes)
-1. [Opening a PR in GitHub](#step-4-opening-a-pr-in-github)
+***
 
-## Step 1: Creating a branch for your PR
+## Step 1&mdash;Creating a branch for your PR
 
 All of PatternFly.org’s current content lives in the “main” PatternFly branch. 
 
@@ -13,7 +10,7 @@ All of PatternFly.org’s current content lives in the “main” PatternFly bra
 
 This branch is the source of truth that contains all published on PatternFly.org. When you create a PR, you will need to create _your own branch_, off of the main branch. This is you will be able to make your edits. When you create a pull request, you are essentially asking the system to pull the content you created from _your branch_ into “main”.
 
-### Sync your local main branch
+### 1.1&mdash;Sync your local main branch
 
 1. Open VS Code and open the `patternfly-org` folder that you created in [your setup process](https://github.com/patternfly/patternfly-org/wiki/First%E2%80%90time-setup-instructions-for-contributors). 
 1. Open a new terminal within VS Code:
@@ -48,7 +45,7 @@ This branch is the source of truth that contains all published on PatternFly.org
 
     <img width="632" alt="Screenshot 2025-02-14 at 1 01 48 PM" src="https://github.com/user-attachments/assets/09667266-efdb-4201-ad55-a0c11e31d701" />
 
-### Create your PR branch
+### 1.2&mdash;Creating your PR branch
 
 Once you're sure that your main branch is updated, you can create a new branch for the issue you're working on.
 
@@ -56,7 +53,7 @@ Once you're sure that your main branch is updated, you can create a new branch f
     - For example, if you’re working on GitHub issue 2020, you would type `git checkout -b iss2020`, to align your branch name with the issue number.
 1. Edit files in VS Code, by referring to [Step 7](#step-7:-create-or-edit-a-file). Your changes should auto save based on [your first-time setup](https://github.com/patternfly/patternfly-org/wiki/First%E2%80%90time-setup-instructions-for-contributors). To check that your changes are saving, you can type `git status` at any point.
 
-### Updating an existing PR branch
+### 1.3&mdash;Updating an existing PR branch
 
 If you're working on updating a PR that you've already opened:
 
@@ -69,48 +66,63 @@ If you're working on updating a PR that you've already opened:
     - For example, if your branch name is “iss2020”, you would type `git checkout iss2020`.
 1. Edit files in VS Code. Continue to [Step 9](#step-9:-stage-and-commit-changes) to commit your changes.
 
-## Step 2: Creating and editing files
+***
 
-Whether you're creating new content or making updates to existing content, [follow our separate PatternFly.org writing guide](https://github.com/patternfly/patternfly-org/wiki/Writing-for-PatternFly.org.
+## Step 2&mdash;Creating and editing files
 
-## Step 3: Staging and committing changes
+Whether you're creating new content or making updates to existing content, [follow our separate PatternFly.org writing guide](https://github.com/patternfly/patternfly-org/wiki/Writing-for-PatternFly.org).
 
-Once you’re finished making changes, stage them in VS Code:
+***
 
-1. Click on the numbered bubble in the left toolbar’s code icon.
+## Step 3&mdash;Staging and committing changes
 
-    <img width="138" alt="Screenshot 2025-02-14 at 1 47 51 PM" src="https://github.com/user-attachments/assets/fc052686-eecb-4c59-8b61-36f02490f19a" />
+### 3.1&mdash;Staging changes
+  Once you’re finished making changes, stage them in VS Code:
 
-1. In the **Changes** tab, right-click and select **Stage** all changes.
+  1. Click on the numbered bubble in the left toolbar’s code icon.
 
-    <img width="611" alt="Screenshot 2025-02-14 at 1 48 41 PM" src="https://github.com/user-attachments/assets/da19f6fd-3884-476b-ad1b-5f620167a5fd" />
+      <img width="138" alt="Screenshot 2025-02-14 at 1 47 51 PM" src="https://github.com/user-attachments/assets/fc052686-eecb-4c59-8b61-36f02490f19a" />
 
-1. Go to your terminal at the bottom of VS Code to commit the changes:
-    1. Type `git status` and press **Enter**. This should list the same files that were listed in your “changes” tab in VSC. If there aren’t any errors, continue to the next step.
-    1. Type `git commit -m ‘docs(component): PR title’` and press **Enter**. 
-        - For example, if you are creating a PR to make edits to the table component design guidelines, you could type `git commit -m ‘docs(table): Updates design guidelines’.` 
-        - Make sure to use single quotation marks (‘). You can edit this title later in GitHub if necessary.
+  1. In the **Changes** tab, right-click and select **Stage** all changes.
+  
+      <img width="611" alt="Screenshot 2025-02-14 at 1 48 41 PM" src="https://github.com/user-attachments/assets/da19f6fd-3884-476b-ad1b-5f620167a5fd" />
 
-1. If this is your first time creating a PR, you may get an error when submitting this command. If not, ignore this step and continue:
+### 3.2&mdash;Committing changes
 
-    1. Author identity unknown
+  1. Go to your terminal at the bottom of VS Code to commit the changes:
+  1. Type `git status` and press **Enter**. This should list the same files that were listed in your “changes” tab in VSC. If there aren’t any errors, continue to the next step.
+  1. Type `git commit -m ‘docs(component): PR title’` and press **Enter**. 
+      - For example, if you are creating a PR to make edits to the table component design guidelines, you could type `git commit -m ‘docs(table): Updates design guidelines’.` 
+      - Make sure to use single quotation marks (‘). You can edit this title later in GitHub if necessary.
+
+#### Note&mdash;Potential errors
+
+If your commit goes through without issue, you can ignore this and continue to the next step.
     
-        To solve this: 
+If this is your first time creating a PR, you may get one of these 2 errors when submitting this command:
 
-          1. Type `git config --global user.email “you@example.com”` , and press **Enter**. Replace you@example.com with the email you used to create your GitHub account.
-          1. Then type `git config --global user.name “Your name”` , and press **Enter**. Replace your name with your GitHub username.
+1. "Author identity unknown"
+    
+    To resolve this: 
 
-    2. fatal: unable to auto-detect email address (got ‘_____’). 
+      1. Type `git config --global user.email “you@example.com”` , and press **Enter**. Replace you@example.com with the email you used to create your GitHub account.
+      1. Then type `git config --global user.name “Your name”` , and press **Enter**. Replace your name with your GitHub username.
 
-        Do not panic, this just means you need to log into your GitHub account within the terminal. 
+2. "fatal: unable to auto-detect email address (got ‘_____’)." 
 
-          1. Follow the steps in [step 1](#step-1-creating-a-branch-for-your-pr).
-          1. Once you get the issue sorted, type in the command that initially gave you the failure/issue again, and then continue to the next step.
+    Do not panic, this just means you need to log into your GitHub account within the terminal. To resolve this: 
 
-1. FINAL STEP! Type `git push origin [name of your branch]` and press **Enter**. 
-    - For example `git push origin iss1234`.
+      1. Follow the steps in [step 1](#step-1-creating-a-branch-for-your-pr).
+      1. Once you get the issue sorted, type in the commit command that initially gave you the failure/issue again and continue to the next step.
 
-## Step 4: Opening a PR in GitHub
+### 3.3&mdash;Pushing changes
+
+  1. FINAL STEP! Type `git push origin [name of your branch]` and press **Enter**. 
+      - For example `git push origin iss1234`.
+
+## Step 4&mdash;Creating your PR
+
+### 4.1&mdash;Creating a PR in GitHub
 
 Navigate to GitHub to finish creating your PR.
  
@@ -130,7 +142,7 @@ Navigate to GitHub to finish creating your PR.
 1. Submit the PR.
     - Once you submit your PR, a preview link will be generated by patternfly-build after all checks have passed. This loads your drafted content onto the PatternFly website, for a better visual of the pending changes:
 
-### PR review 
+### 4.2&mdash;PR review process
 
 Now that you’ve created your PR, and have it up for review, your reviewer will take a look at your PR and either:
 
