@@ -1,4 +1,4 @@
-# Wiki docs 
+# Table of contents
 
 ## Setup
 * [First time setup](https://github.com/patternfly/patternfly-org/wiki/First%E2%80%90time-setup-for-contributors)
@@ -14,3 +14,4 @@
 * [PatternFly 3 version bumping](https://github.com/patternfly/patternfly-org/wiki/PatternFly-3-version-bumping)
 * [PatternFly 3 example contributions](https://github.com/patternfly/patternfly-org/wiki/Contributing-Patternfly-3-Code-Examples)
 * [PatternFly 4 version bumping](https://github.com/patternfly/patternfly-org/wiki/PatternFly-4-version-bumping)
+
