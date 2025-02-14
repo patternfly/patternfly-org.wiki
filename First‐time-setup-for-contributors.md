@@ -1,9 +1,11 @@
 **Note:** [You can refer to this resource to learn about GitHub terminology and concepts](https://github.com/patternfly/patternfly-design/wiki/Understanding-GitHub-Concepts).
 
-If you've never contributed to `patternfly-org` before, you will need to complete the following steps before getting started:
-1. [Step 1. Fork the repo](#step-1-fork-the-repo)
-1. [Step 2. Configure your local environment](#step-2-configure-your-local-environment)
-1. [Step 3. Set up VS Code](#step-3-set-up-vs-code)
+# Table of contents 
+- [Step 1. Fork the repo](#step-1-fork-the-repo)
+- [Step 2. Configure your local environment](#step-2-configure-your-local-environment)
+- [Step 3. Set up VS Code](#step-3-set-up-vs-code)
+
+*** 
 
 ## Step 1. Fork the repo
 1. Before you can contribute content, you’ll need to fork the upstream `patternfly-org` repo to your GitHub account.
@@ -17,6 +19,8 @@ If you've never contributed to `patternfly-org` before, you will need to complet
     - Select **create fork** in the prompt that appears: 
 
        <img width="600" alt="Screenshot 2025-02-14 at 11 55 36 AM" src="https://github.com/user-attachments/assets/cf1b81cc-2757-4edf-b22d-c6b76419e92b" />
+
+***
 
 ## Step 2. Configure your local environment
 1. Create a folder in your computer’s **Documents** folder to store the repo content, and name it “repos”.
@@ -38,6 +42,8 @@ If you've never contributed to `patternfly-org` before, you will need to complet
        - Type `cd patternfly-org` and press **Enter**.
        - Type `git remote add upstream https://github.com/patternfly/patternfly-org.git` and press **Enter**.
 
+***
+
 ## Step 3: Set up VS Code
 
 1. Download [Microsoft Visual Studio Code](https://code.visualstudio.com/) (VS Code) or your code editor of choice. Note that our contribution instructions will refer to VS Code, but you can adapt them to your own editor.
@@ -53,8 +59,12 @@ If you've never contributed to `patternfly-org` before, you will need to complet
 
     <img width="600" alt="Screenshot 2025-02-14 at 12 42 24 PM" src="https://github.com/user-attachments/assets/c8b9df9a-649f-43f7-8183-f6c6095add29" />
 
+***
+
+You're done! Now, you're ready to follow our [contribution guide](https://github.com/patternfly/patternfly-org/wiki/Contribution-guide).
 
 ***
 
+## Get help 
 
-You're done! Now, you're ready to follow our contribution guide.
+If you run into issues with this guide, or if you have any questions, reach out to Erin Donehoo (edonehoo).
