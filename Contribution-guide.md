@@ -1,5 +1,7 @@
 **Note:** This guide is primarily intended to instruct designers on proper GitHub usage.
 
+Related docs: [First-time setup for contributors](https://github.com/patternfly/patternfly-org/wiki/First%E2%80%90time-setup-for-contributors) & [Writing for PatternFly.org](https://github.com/patternfly/patternfly-org/wiki/Writing-for-PatternFly.org)
+
 # Table of contents 
 - [Step 1&mdash;Creating a branch for your PR](#step-1creating-a-branch-for-your-pr)
     - [1.1&mdash;Sync your local main branch](#11sync-your-local-main-branch)
