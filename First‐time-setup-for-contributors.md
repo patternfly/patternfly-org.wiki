@@ -3,7 +3,7 @@
 # Table of contents 
 - [Step 1&mdash;Fork the repo](#step-1fork-the-repo)
 - [Step 2&mdash;Configure your local environment](#step-2configure-your-local-environment)
-- [Step 3&mdash;Set up VS Code](##tep-3set-up-vs-code)
+- [Step 3&mdash;Set up VS Code](#step-3set-up-vs-code)
 
 *** 
 
