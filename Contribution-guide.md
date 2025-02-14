@@ -2,6 +2,8 @@
 
 Related docs: [First-time setup for contributors](https://github.com/patternfly/patternfly-org/wiki/First%E2%80%90time-setup-for-contributors) & [Writing for PatternFly.org](https://github.com/patternfly/patternfly-org/wiki/Writing-for-PatternFly.org)
 
+Terms: PR&mdash;Pull request
+
 # Table of contents 
 - [Step 1&mdash;Creating a branch for your PR](#step-1creating-a-branch-for-your-pr)
     - [1.1&mdash;Sync your local main branch](#11sync-your-local-main-branch)
@@ -29,65 +31,63 @@ This branch is the source of truth that contains all published on PatternFly.org
 
 ### 1.1&mdash;Sync your local main branch
 
-1. Open VS Code and open the `patternfly-org` folder that you created in [your setup process](https://github.com/patternfly/patternfly-org/wiki/First%E2%80%90time-setup-instructions-for-contributors). 
+1. In VS Cod, open the `patternfly-org` folder that you created in [your setup process](https://github.com/patternfly/patternfly-org/wiki/First%E2%80%90time-setup-instructions-for-contributors). 
 1. Open a new terminal within VS Code:
 
     <img width="300" alt="Screenshot 2025-02-14 at 12 58 42 PM" src="https://github.com/user-attachments/assets/f8a6acbd-a221-445f-8930-e34b39335743" />
 
 1. In your terminal (should open at the bottom of VS Code), enter these commands to make sure you have the latest version of the main branch:
-    1. First, type `git status`. This will display the branch you are on. 
-    1. If you’re not on branch main, type `git checkout main` You can type  `git status` at any point to figure out where you are. 
-    1. Once you’re on the main branch, type `git fetch upstream`. This fetches the latest changes from the main branch.
+    1. Type `git status` and press **Enter** to display the branch you are on. 
+    1. If you’re not on branch main, type `git checkout main` and press **Enter**. 
+        - **Note:** that you can type  `git status` at any point to figure out where you are. 
+    1. Once you’re on the main branch, type `git fetch upstream` and press **Enter** to retrieve the latest changes from PatternFly.org.
     1. Type `git merge upstream/main` to merge the latest changes to your local branch.
-    1. Then type `git push` to complete the merge.
-        1. You could get the following popup after typing `git push`. If so, click **Allow**.
+    1. Type `git push` and press **Enter** to complete the merge.
 
-           <img width="300" alt="Screenshot 2025-02-14 at 1 00 39 PM" src="https://github.com/user-attachments/assets/e7d504ba-8eaf-4677-bb27-c386a98a6638" />
-
-	       - Then click **Authorize Visual-Studio-Code** if/when prompted.
-
-                <img width="300" alt="Screenshot 2025-02-14 at 1 04 47 PM" src="https://github.com/user-attachments/assets/6cbccc75-9952-4a41-a5fb-a2bc08fcfa65" />
-
-        2. You could also get the following prompt: `Username for https://github.com:`
-            - If so, type in your GitHub username, then press **Enter**.
-            - In the following field, DO NOT type in your regular GitHub account password. Instead, create a token by following [GitHub's instructions](https://docs.github.com/en/authentication/keeping-your-account-and-data-secure/creating-a-personal-access-token).
-               - At step 7, set it to never expire.
-               - At step 8, check all the fields.
-            - Once you have your personal access token code, copy it and paste it in the password field back in the VS Code terminal. Then press **Enter**. 
-               - WARNING! The password field will not show anything while you type, so make sure you are careful/paying attention. Just because nothing is showing up does not mean it did not go through.
-
-    #### Complete synching example
-
-    Here's what successfully updating your main branch looks like:
+    The complete process will resemble this: 
 
     <img width="632" alt="Screenshot 2025-02-14 at 1 01 48 PM" src="https://github.com/user-attachments/assets/09667266-efdb-4201-ad55-a0c11e31d701" />
+      
+#### Note&mdash;Errors when pushing
+
+1. Sign-in error
+
+    It's possible that you'll get the following popup after typing `git push`. 
+
+    <img width="300" alt="Screenshot 2025-02-14 at 1 00 39 PM" src="https://github.com/user-attachments/assets/e7d504ba-8eaf-4677-bb27-c386a98a6638" />
+
+    If so, 
+      1. Click **Allow**.
+      1. Click **Authorize Visual-Studio-Code** if/when prompted.
+
+          <img width="300" alt="Screenshot 2025-02-14 at 1 04 47 PM" src="https://github.com/user-attachments/assets/6cbccc75-9952-4a41-a5fb-a2bc08fcfa65" />
+
+2. Request for password
+
+    You could also get the following prompt: `Username for https://github.com:`
+
+    1. Type in your GitHub username, then press **Enter**.
+    1. DO NOT type in your regular GitHub account password. Instead, create a token by following [GitHub's instructions](https://docs.github.com/en/authentication/keeping-your-account-and-data-secure/creating-a-personal-access-token).
+       - At step 7, set it to never expire.
+       - At step 8, check all the fields.
+    1. Once you have your personal access token code, copy it and paste it in the VS Code terminal and press **Enter**. 
+       - **Note:** For security reasons, the terminal's password field will not show characters as you enter the token, but it is still working.
 
 ### 1.2&mdash;Creating your PR branch
 
-Once you're sure that your main branch is updated, you can create a new branch for the issue you're working on.
+Once your main branch is updated, you can create a new PR branch for the issue you're working on.
 
 1. Type `git checkout -b [name of your branch]` and press **Enter**. 
-    - For example, if you’re working on GitHub issue 2020, you would type `git checkout -b iss2020`, to align your branch name with the issue number.
-1. Edit files in VS Code, by referring to [Step 7](#step-7:-create-or-edit-a-file). Your changes should auto save based on [your first-time setup](https://github.com/patternfly/patternfly-org/wiki/First%E2%80%90time-setup-instructions-for-contributors). To check that your changes are saving, you can type `git status` at any point.
-
-### 1.3&mdash;Updating an existing PR branch
-
-If you're working on updating a PR that you've already opened:
-
-1. Navigate your VS Code terminal to the right folder. Follow bullets 1 and 2 of creating a new PR if you need help.
-    - Not sure what your original branch was? You can find it beneath the title of of your GitHub PR:
-        
-        <img width="912" alt="Screenshot 2025-02-14 at 1 19 11 PM 1" src="https://github.com/user-attachments/assets/706053f7-897b-48b8-93f2-8849a056a9aa" />
-
-1. Navigate to the PR branch by typing `git checkout [name of your branch]`. 
-    - For example, if your branch name is “iss2020”, you would type `git checkout iss2020`.
-1. Edit files in VS Code. Continue to [Step 9](#step-9:-stage-and-commit-changes) to commit your changes.
+    - **Example:** If you’re working on GitHub issue 2020, you would type `git checkout -b iss2020`.
+1. Continue to [step 2](#step-2creating-and-editing-files) to make changes on your PR branch. 
 
 ***
 
 ## Step 2&mdash;Creating and editing files
 
 Whether you're creating new content or making updates to existing content, [follow our separate PatternFly.org writing guide](https://github.com/patternfly/patternfly-org/wiki/Writing-for-PatternFly.org).
+
+Your changes should auto save based on [your first-time setup](https://github.com/patternfly/patternfly-org/wiki/First%E2%80%90time-setup-instructions-for-contributors). To check that your changes are saving, you can type `git status` at any point.
 
 ***
 
@@ -102,7 +102,7 @@ Whether you're creating new content or making updates to existing content, [foll
 
   1. In the **Changes** tab, right-click and select **Stage** all changes.
   
-      <img width="611" alt="Screenshot 2025-02-14 at 1 48 41 PM" src="https://github.com/user-attachments/assets/da19f6fd-3884-476b-ad1b-5f620167a5fd" />
+      <img width="400" alt="Screenshot 2025-02-14 at 1 48 41 PM" src="https://github.com/user-attachments/assets/da19f6fd-3884-476b-ad1b-5f620167a5fd" />
 
 ### 3.2&mdash;Committing changes
 
@@ -151,13 +151,14 @@ Navigate to GitHub to finish creating your PR.
 
     <img width="600" alt="Screenshot 2025-02-14 at 1 55 16 PM" src="https://github.com/user-attachments/assets/abca781f-98ce-48c3-a45b-448ff992122a" />
 
-1. Change your PR title if you need to, to describe what the issue was.
+1. Change your PR title if needed.
 
-1. Update the description with the words “closes #issuenumber”. For example, if the design doc issue you’re addressing is issue 1234, you would comment “closes #1234”. When you type in the number, the list of issues should pop up - so you can just click the issue from there! 
-    - Doing this automatically close the original design doc issue when the PR is merged.
+1. Update the description with the words “Closes #issuenumber”. For example, if you’re addressing issue 1234, you would add “Closes #1234”. When you type in the number, you can select your issue from the popup. Adding this text ensures that your PR will automatically close the original issue in GitHub.
 1. Tag edonehoo to initiate a final review.
 1. Submit the PR.
-    - Once you submit your PR, a preview link will be generated by patternfly-build after all checks have passed. This loads your drafted content onto the PatternFly website, for a better visual of the pending changes:
+    - Once you submit your PR, a preview link will be generated as a comment. This loads your drafted content onto the PatternFly website, for a better visual of the pending changes:
+     
+         <img width="600" alt="Screenshot 2025-02-14 at 3 46 22 PM" src="https://github.com/user-attachments/assets/5b098cf8-1da1-4fb6-9c31-48da593e816c" />
 
 ### 4.2&mdash;PR review process
 
@@ -168,12 +169,18 @@ Now that you’ve created your PR, and have it up for review, your reviewer will
 
 To update your PR based on feedback:
 
-1. In VS Code, navigate to your PR branch (git checkout [branchname])
-Make your edits
-1. Follow [the steps](#step-4-create-a-pr-in-github) to stage and commit your edits.
-1. Once you commit and push your changes, a new line will appear in your PR page, showing that you’ve pushed something new/made changes to your PR. (You will not see a green button again to “create a pull request” since you’ve already created one. You are simply adding to an existing one in this case.)
-1. Ping your reviewer again to let them know that you’ve made updates and that they should do another review.
-1. Upon merging the pull request, new content will become live on the website in the next release.
+1. Navigate your VS Code terminal to your PR branch by typing `git checkout [name of your branch]`.
+    - Not sure what your original branch was? You can find it beneath the title of of your GitHub PR:
+        
+        <img width="600" alt="Screenshot 2025-02-14 at 1 19 11 PM 1" src="https://github.com/user-attachments/assets/706053f7-897b-48b8-93f2-8849a056a9aa" />
+
+    - For example, if your branch name is “iss2020”, you would type `git checkout iss2020`.
+
+1. Edit files in VS Code. 
+1. Follow [step 4](#step-4creating-your-pr) to stage and commit your edits.
+1. Once you commit and push your changes, a new line will appear on your PR page, showing that you’ve pushed something new/made changes to your PR. 
+1. Message or tag your reviewer to let them know that you’ve made updates that are ready for another review.
+1. Once your PR is merged, your new content will go live on the website in the next release. Congrats!
 
 ***
 
