@@ -1,13 +1,13 @@
 **Note:** [You can refer to this resource to learn about GitHub terminology and concepts](https://github.com/patternfly/patternfly-design/wiki/Understanding-GitHub-Concepts).
 
 # Table of contents 
-- [Step 1. Fork the repo](#step-1-fork-the-repo)
-- [Step 2. Configure your local environment](#step-2-configure-your-local-environment)
-- [Step 3. Set up VS Code](#step-3-set-up-vs-code)
+- [Step 1&mdash;Fork the repo](#step-1-fork-the-repo)
+- [Step 2&mdash;Configure your local environment](#step-2-configure-your-local-environment)
+- [Step 3&mdash;Set up VS Code](#step-3-set-up-vs-code)
 
 *** 
 
-## Step 1. Fork the repo
+## Step 1&mdash;Fork the repo
 1. Before you can contribute content, you’ll need to fork the upstream `patternfly-org` repo to your GitHub account.
     - [Create a GitHub account](https://github.com/) if you don’t already have one.
     - Once you’re logged in to GitHub, go to the [patternfly-org repo](https://www.github.com/patternfly/patternfly-org).
@@ -22,7 +22,7 @@
 
 ***
 
-## Step 2. Configure your local environment
+## Step 2&mdash;Configure your local environment
 1. Create a folder in your computer’s **Documents** folder to store the repo content, and name it “repos”.
 1. Clone the repo to this file location. If you already know how to clone you can do so and jump to the next step. Otherwise, follow these steps:
     1. Open your computer’s terminal.
@@ -44,7 +44,7 @@
 
 ***
 
-## Step 3: Set up VS Code
+## Step 3&mdash;Set up VS Code
 
 1. Download [Microsoft Visual Studio Code](https://code.visualstudio.com/) (VS Code) or your code editor of choice. Note that our contribution instructions will refer to VS Code, but you can adapt them to your own editor.
 1. In VS Code, open the `patternfly-org` file that you just created.
