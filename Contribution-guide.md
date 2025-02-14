@@ -1,6 +1,6 @@
 **Note:** This guide is primarily intended to instruct designers on proper GitHub usage.
 
-Related docs: [First-time setup for contributors](https://github.com/patternfly/patternfly-org/wiki/First%E2%80%90time-setup-for-contributors) & [Writing for PatternFly.org](https://github.com/patternfly/patternfly-org/wiki/Writing-for-PatternFly.org)
+Related docs: [First-time setup for contributors](https://github.com/patternfly/patternfly-org/wiki/First%E2%80%90time-setup-for-contributors) & [Guidelines for PatternFly.org content](https://github.com/patternfly/patternfly-org/wiki/Guidelines-for-PatternFly.org-content)
 
 Terms: PR&mdash;Pull request
 
