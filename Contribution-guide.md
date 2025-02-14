@@ -1,5 +1,20 @@
 **Note:** This guide is primarily intended to instruct designers on proper GitHub usage.
 
+# Table of contents 
+- [Step 1&mdash;Creating a branch for your PR](#step-1creating-a-branch-for-your-pr)
+    - [1.1&mdash;Sync your local main branch](#11sync-your-local-main-branch)
+    - [1.2&mdash;Creating your PR branch](#12creating-your-pr-branch)
+    - [1.3&mdash;Updating an existing PR branch](#13updating-an-existing-pr-branch)
+- [Step 2&mdash;Creating and editing files](#step-2creating-and-editing-files)
+- [Step 3&mdash;Staging and committing changes](#step-3staging-and-committing-changes)
+    - [3.1&mdash;Staging changes](#31staging-changes)
+    - [3.2&mdash;Committing changes](#32committing-changes)
+    - [Note&mdash;Potential errors](#notepotential-errors)
+    - [3.3&mdash;Pushing changes](#33pushing-changes)
+- [Step 4&mdash;Creating your PR](#step-4creating-your-pr)
+    - [4.1&mdash;Creating a PR in GitHub](#41creating-a-pr-in-github)
+    - [4.2&mdash;PR review process](#42pr-review-process)
+- [Get help](#get-help)
 ***
 
 ## Step 1&mdash;Creating a branch for your PR
@@ -160,6 +175,7 @@ Make your edits
 
 ***
 
+## Get help
 
 **Note:** If your PR has merge conflicts in GitHub, reach out to Erin Donehoo (edonehoo) for help.
 
