@@ -1,9 +1,9 @@
 **Note:** [You can refer to this resource to learn about GitHub terminology and concepts](https://github.com/patternfly/patternfly-design/wiki/Understanding-GitHub-Concepts).
 
 # Table of contents 
-- [Step 1&mdash;Fork the repo](#step-1-fork-the-repo)
-- [Step 2&mdash;Configure your local environment](#step-2-configure-your-local-environment)
-- [Step 3&mdash;Set up VS Code](#step-3-set-up-vs-code)
+- [Step 1&mdash;Fork the repo](#step1-fork-the-repo)
+- [Step 2&mdash;Configure your local environment](#step-2configure-your-local-environment)
+- [Step 3&mdash;Set up VS Code](#step3-set-up-vs-code)
 
 *** 
 
