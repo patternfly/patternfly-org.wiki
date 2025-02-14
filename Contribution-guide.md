@@ -8,7 +8,6 @@ Terms: PR&mdash;Pull request
 - [Step 1&mdash;Creating a branch for your PR](#step-1creating-a-branch-for-your-pr)
     - [1.1&mdash;Sync your local main branch](#11sync-your-local-main-branch)
     - [1.2&mdash;Creating your PR branch](#12creating-your-pr-branch)
-    - [1.3&mdash;Updating an existing PR branch](#13updating-an-existing-pr-branch)
 - [Step 2&mdash;Creating and editing files](#step-2creating-and-editing-files)
 - [Step 3&mdash;Staging and committing changes](#step-3staging-and-committing-changes)
     - [3.1&mdash;Staging changes](#31staging-changes)
