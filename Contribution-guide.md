@@ -136,6 +136,8 @@ If this is your first time creating a PR, you may get one of these 2 errors when
   1. FINAL STEP! Type `git push origin [name of your branch]` and press **Enter**. 
       - For example `git push origin iss1234`.
 
+*** 
+
 ## Step 4&mdash;Creating your PR
 
 ### 4.1&mdash;Creating a PR in GitHub
