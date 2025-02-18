@@ -84,7 +84,7 @@ Once your main branch is updated, you can create a new PR branch for the issue y
 
 ## Step 2&mdash;Creating and editing files
 
-Whether you're creating new content or making updates to existing content, [follow our separate PatternFly.org writing guide](https://github.com/patternfly/patternfly-org/wiki/Writing-for-PatternFly.org).
+Whether you're creating new content or making updates to existing content, [follow our separate PatternFly.org writing guide](https://github.com/patternfly/patternfly-org/wiki/Guidelines-for-PatternFly.org-content).
 
 Your changes should auto save based on [your first-time setup](https://github.com/patternfly/patternfly-org/wiki/First%E2%80%90time-setup-instructions-for-contributors). To check that your changes are saving, you can type `git status` at any point.
 
