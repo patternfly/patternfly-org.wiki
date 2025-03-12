@@ -103,7 +103,7 @@ To add or replace an image within a markdown file:
 
         ``` 
         <div class="ws-docs-content-img">
-        `![Alt text](.img/filename.svg)
+        ![Alt text](.img/filename.svg)
         </div>
         ```
 
