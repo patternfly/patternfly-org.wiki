@@ -17,6 +17,7 @@ Terms: PR&mdash;Pull request
 - [Step 4&mdash;Creating your PR](#step-4creating-your-pr)
     - [4.1&mdash;Creating a PR in GitHub](#41creating-a-pr-in-github)
     - [4.2&mdash;PR review process](#42pr-review-process)
+- [Local testing](#local-testing)
 - [Get help](#get-help)
 ***
 
