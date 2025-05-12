@@ -184,6 +184,30 @@ To update your PR based on feedback:
 1. Once your PR is merged, your new content will go live on the website in the next release. Congrats!
 
 ***
+## Local testing
+
+If you'd like to test your changes locally, rather than wait for GitHub to generate a PR preview link, you'll need to install a couple of things: 
+- [NodeJS](https://nodejs.org/en/download/)
+- [Yarn](https://classic.yarnpkg.com/en/docs/install/#mac-stable)(requires NodeJS)
+    - Once NodeJS is installed, you can install yarn via `npm install --global yarn` in your terminal.
+    - Check that yarn is installed via `yarn --version`. 
+    - If you get errors, reach out to Erin Donehoo.
+
+Once you're set up with NodeJS and Yarn, you will be able to run your local changes from within VS Code: 
+1. Make your changes. 
+1. In your terminal (can be done before adding, committing, and pushing) , run `yarn install`, followed by `yarn start`. This will take some time.
+1. It will start trying to build your local website, you'll see a message like this: 
+
+    <img width="677" alt="image" src="https://github.com/user-attachments/assets/c0328b1f-528a-4eb9-ad32-58155788a51c" />
+
+    - If there are any errors in your files (like page path typos), Yarn will not be able to build the site. There will be context within the terminal error. Warnings are usually okay to ignore.
+1. Once the build is successful, you'll receive this message: 
+   
+   <img width="509" alt="image" src="https://github.com/user-attachments/assets/c10ddfe8-42af-4d60-805d-50f033790253" />
+
+1. In Chrome/Safari/Firefox/Etc. go to the url: http://localhost:8003/. You should see the PatternFly website load. Your changes will be applied to whichever pages you're working on! You can keep making changes in VS Code and your browser tab will update to reflect them instantly.
+
+***
 
 ## Get help
 
